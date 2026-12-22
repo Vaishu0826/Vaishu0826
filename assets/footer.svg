@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">Animated Profile Footer</title>
+  <desc id="footerDesc">Dark-themed animated wave footer for Vaishnavi Murugananthan with purple, blue, and cyan gradients.</desc>
+
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B14" />
+      <stop offset="55%" stop-color="#0F1426" />
+      <stop offset="100%" stop-color="#171233" />
+    </linearGradient>
+
+    <linearGradient id="footerWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="footerWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.34" />
+    </linearGradient>
+
+    <linearGradient id="footerLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="1196" height="146" rx="16" ry="16" />
+    </clipPath>
+
+    <style>
+      .footer-main {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #F8FAFC;
+      }
+      .footer-sub {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        fill: #CBD5E1;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="150" fill="url(#footerBg)" />
+
+    <!-- Animated waves -->
+    <path fill="url(#footerWave1)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,74 C200,32 420,108 660,64 C900,20 1060,96 1200,56 L1200,150 L0,150 Z;
+                M0,60 C220,104 450,24 680,72 C920,114 1080,32 1200,70 L1200,150 L0,150 Z;
+                M0,74 C200,32 420,108 660,64 C900,20 1060,96 1200,56 L1200,150 L0,150 Z" />
+    </path>
+    <path fill="url(#footerWave2)">
+      <animate attributeName="d" dur="13s" repeatCount="indefinite"
+        values="M0,96 C260,62 490,126 760,84 C980,50 1110,114 1200,82 L1200,150 L0,150 Z;
+                M0,84 C260,126 510,58 760,98 C990,130 1110,64 1200,94 L1200,150 L0,150 Z;
+                M0,96 C260,62 490,126 760,84 C980,50 1110,114 1200,82 L1200,150 L0,150 Z" />
+    </path>
+
+    <!-- Bottom glowing bar -->
+    <rect x="0" y="146" width="1200" height="4" fill="url(#footerLine)" />
+
+    <!-- Subtle twinkling stars -->
+    <circle cx="140" cy="34" r="2" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="310" cy="48" r="1.5" fill="#A855F7">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="890" cy="30" r="2" fill="#60A5FA">
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="46" r="1.8" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.75;0.2;0.75" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Centered Text -->
+    <text x="600" y="72" text-anchor="middle" class="footer-main">Thank you for visiting my profile!</text>
+    <text x="600" y="102" text-anchor="middle" class="footer-sub">Open to Software Engineering, Backend &amp; Full Stack opportunities in the United Kingdom  •  @Vaishu0826</text>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="146" rx="16" ry="16" fill="none" stroke="url(#footerLine)" stroke-opacity="0.55" stroke-width="1.5" />
+</svg>
