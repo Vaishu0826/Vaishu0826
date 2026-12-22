@@ -3,30 +3,30 @@
   <!-- Animated Welcome Header Banner -->
   <img src="./assets/header.svg" alt="Vaishnavi Murugananthan - Full Stack Developer, Backend Developer, MSc Computer Science Student" width="100%" />
 
-  <br /><br />
-
-  <!-- Animated Typing Introduction -->
-  <a href="https://github.com/Vaishu0826">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;width=760&amp;height=45&amp;lines=Hi%2C+I'm+Vaishnavi+Murugananthan+%F0%9F%91%8B;Full+Stack+%26+Backend+Software+Engineer;MSc+Computer+Science+Student+%40+UCB+Birmingham;Building+Scalable+Web%2C+Mobile+%26+API+Solutions" alt="Animated typing introduction" />
-  </a>
-
-  <br /><br />
-
-  <!-- Status, Visitor Counter & Quick Links -->
+  <!-- Animated Typing Introduction (Dark & Light Mode Optimized) -->
   <p align="center">
-    <img src="./assets/badge-open-to-work.svg" alt="Open to Work - UK" height="34" />
-    &nbsp;
-    <a href="https://www.linkedin.com/in/vaishnavi-murugananthan-158066291" target="_blank" rel="noopener noreferrer">
-      <img src="./assets/badge-linkedin.svg" alt="Connect on LinkedIn" height="34" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Vaishu0826" target="_blank" rel="noopener noreferrer">
-      <img src="./assets/badge-github.svg" alt="Follow Vaishu0826 on GitHub" height="34" />
+    <a href="https://github.com/Vaishu0826">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;width=760&amp;height=38&amp;lines=Hi%2C+I'm+Vaishnavi+Murugananthan+%F0%9F%91%8B;Full+Stack+%26+Backend+Software+Engineer;MSc+Computer+Science+Student+%40+UCB+Birmingham;Building+Scalable+Web%2C+Mobile+%26+API+Solutions" />
+        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=6D28D9&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;width=760&amp;height=38&amp;lines=Hi%2C+I'm+Vaishnavi+Murugananthan+%F0%9F%91%8B;Full+Stack+%26+Backend+Software+Engineer;MSc+Computer+Science+Student+%40+UCB+Birmingham;Building+Scalable+Web%2C+Mobile+%26+API+Solutions" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=6D28D9&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;width=760&amp;height=38&amp;lines=Hi%2C+I'm+Vaishnavi+Murugananthan+%F0%9F%91%8B;Full+Stack+%26+Backend+Software+Engineer;MSc+Computer+Science+Student+%40+UCB+Birmingham;Building+Scalable+Web%2C+Mobile+%26+API+Solutions" alt="Animated typing introduction" />
+      </picture>
     </a>
   </p>
 
+  <!-- Status, Social Links & Visitor Counter -->
   <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Vaishu0826&amp;label=Profile+Visitors&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile Visitors Counter" height="28" />
+    <img src="./assets/badge-open-to-work.svg" alt="Open to Work - UK" height="32" />
+    &nbsp;
+    <a href="https://www.linkedin.com/in/vaishnavi-murugananthan-158066291" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/badge-linkedin.svg" alt="Connect on LinkedIn" height="32" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Vaishu0826" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/badge-github.svg" alt="Follow Vaishu0826 on GitHub" height="32" />
+    </a>
+    &nbsp;
+    <img src="https://komarev.com/ghpvc/?username=Vaishu0826&amp;label=Profile+Visitors&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile Visitors Counter" height="32" />
   </p>
 
 </div>
